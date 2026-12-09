@@ -1,8 +1,8 @@
 # samuelriedel.com
 
-Web personal de Samuel Riedel, Junior Backend Developer. Sitio estático (HTML, CSS y JS sin dependencias) publicado con GitHub Pages.
+Personal website of Samuel Riedel, Junior Backend Developer. Static site (HTML, CSS and dependency-free JS) hosted on GitHub Pages.
 
-- `index.html`: contenido en español.
-- `js/main.js`: traducciones al inglés y menú móvil.
-- `css/styles.css`: estilos.
-- `assets/cv/`: CV en PDF (ES y EN).
+- `index.html`: page content (Spanish by default).
+- `js/main.js`: English translations and mobile menu.
+- `css/styles.css`: styles.
+- `assets/cv/`: CV PDFs (ES and EN).
