@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samuel Riedel · Junior Backend Developer</title>
+<meta name="description" content="Samuel Riedel, Junior Backend Developer en Barcelona. Java, SQL, PostgreSQL y Docker.">
+<meta property="og:title" content="Samuel Riedel · Junior Backend Developer">
+<meta property="og:description" content="Java · SQL · PostgreSQL · Docker · Barcelona">
+<meta property="og:url" content="https://www.samuelriedel.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1419">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f1419'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%235b9dff'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#top">samuel<span>.riedel</span>()</a>
+    <div class="links" id="nav-links">
+      <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+      <a href="#experiencia" data-i18n="nav.experience">Experiencia</a>
+      <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    </div>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menú">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+
+<header class="wrap hero">
+  <div>
+    <h1>Samuel Riedel</h1>
+    <p class="role"><strong>Junior Backend Developer</strong> · Java · SQL · PostgreSQL · Docker</p>
+    <p class="lead" data-i18n="hero.lead">Aprendo construyendo. Estudio DAM en ILERNA, mantengo un homelab con Ubuntu Server
+      y estoy convirtiendo mi proyecto en Java en una API REST con Spring Boot.</p>
+    <div class="btns">
+      <a class="btn primary" href="#proyectos" data-i18n="hero.cta">Ver proyectos</a>
+      <!-- Quitar "hidden" cuando estén en assets/cv/ los PDF sin teléfono (Samuel_Riedel_CV_ES.pdf y Samuel_Riedel_CV_EN.pdf) -->
+      <a class="btn" hidden href="assets/cv/Samuel_Riedel_CV_ES.pdf" data-cv download data-i18n="hero.cv">Descargar CV</a>
+      <a class="btn" href="https://github.com/Samuel-Riedel" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+  <div class="terminal" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="k">$</span> <span class="w">whoami</span>
+samuel-riedel
+<span class="k">$</span> <span class="w">cat stack.txt</span>
+java 21 · maven · jackson
+postgresql · sql · docker · linux
+<span class="k">$</span> <span class="w">git log --oneline -1</span>
+<span class="s">a3f9c1e</span> feat: REST API with Spring Boot
+<span class="k">$</span> <span class="w">echo $STATUS</span>
+open to hybrid · remote · on-site<span class="k cursor">▍</span></pre>
+  </div>
+</header>
+
+<section id="sobre-mi">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="about.eyebrow">// 01 · sobre mí</p>
+    <h2 data-i18n="about.title">Desarrollador backend en formación, centrado en Java</h2>
+    <div class="about">
+      <div>
+        <p data-i18n="about.p1">Aprendo construyendo. Mi proyecto actual es una app en <strong>Java 21</strong> que consume una API externa,
+          gestiona una colección y la guarda en JSON. Ahora la estoy convirtiendo en una <strong>API REST con Spring Boot</strong>,
+          PostgreSQL, tests automatizados y Docker.</p>
+        <p data-i18n="about.p2">Estudio el <strong>CFGS de Desarrollo de Aplicaciones Multiplataforma</strong> en ILERNA y, en casa, mantengo un
+          homelab con Ubuntu Server donde despliego servicios con Docker y administro bases de datos PostgreSQL.</p>
+        <p data-i18n="about.p3">Vengo del mundo de los medios digitales y el control de calidad. De ahí me traigo la atención al detalle
+          y la costumbre de documentar y revisar con cuidado.</p>
+      </div>
+      <div class="rule" data-i18n="about.rule"><strong>Mi regla con la IA:</strong> uso Claude Code en mi flujo,
+        pero no hago commit de código que no sepa explicar. Planifico cada cambio, reviso cada archivo y lo pruebo.</div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <p class="eyebrow">// 02 · stack</p>
+    <h2 data-i18n="stack.title">Tecnologías con las que trabajo</h2>
+    <div class="stack">
+      <div class="group"><h3 data-i18n="stack.lang">Lenguajes</h3><div class="chips">
+        <span class="chip">Java 21</span><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">JavaScript</span></div></div>
+      <div class="group"><h3 data-i18n="stack.data">Datos</h3><div class="chips">
+        <span class="chip">PostgreSQL</span><span class="chip" data-i18n="stack.relational">Diseño relacional</span><span class="chip">Jackson / JSON</span></div></div>
+      <div class="group"><h3 data-i18n="stack.tools">Herramientas</h3><div class="chips">
+        <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Maven</span><span class="chip">Docker</span><span class="chip">Linux / Bash</span></div></div>
+      <div class="group"><h3 data-i18n="stack.learning">Aprendiendo</h3><div class="chips">
+        <span class="chip learn">Spring Boot</span><span class="chip learn">REST APIs</span><span class="chip learn">JPA</span><span class="chip learn">JUnit 5</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="projects.eyebrow">// 03 · proyectos</p>
+    <h2 data-i18n="projects.title">Lo que estoy construyendo</h2>
+    <div class="projects">
+      <article class="proj">
+        <div class="thumb" aria-hidden="true">public class Sprite {
+    private final String id;
+    private final String name;
+    private boolean owned;
+}
+
+GET /api/sprites  →  200 OK</div>
+        <div class="body">
+          <p class="status" data-i18n="projects.wip">● EN DESARROLLO</p>
+          <h3>Fortnite Sprite Tracker</h3>
+          <p data-i18n="projects.p1.desc">App en Java 21 que consume la API de Fortnite y hace seguimiento de una colección de sprites.</p>
+          <ul data-i18n="projects.p1.list">
+            <li>POO con jerarquía de clases y Collections Framework</li>
+            <li>Consumo de API REST y serialización JSON con Jackson</li>
+            <li>Próximo paso: API REST con Spring Boot, PostgreSQL, tests y Docker</li>
+          </ul>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Maven</span><span class="chip">Jackson</span><span class="chip">PostgreSQL</span></div>
+          <div class="foot"><a href="https://github.com/Samuel-Riedel" target="_blank" rel="noopener" data-i18n="projects.github">Ver en GitHub ↗</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="thumb b" aria-hidden="true">$ docker ps --format "{{.Names}}"
+postgres
+...
+
+$ systemctl status docker
+● active (running)</div>
+        <div class="body">
+          <p class="status" data-i18n="projects.ongoing">● EN CURSO</p>
+          <h3>Homelab</h3>
+          <p data-i18n="projects.p2.desc">Servidor personal con Ubuntu Server donde despliego servicios autoalojados.</p>
+          <ul data-i18n="projects.p2.list">
+            <li>Gestión de contenedores con Docker</li>
+            <li>Despliegue y administración de bases de datos PostgreSQL</li>
+            <li>Resolución de incidencias en servicios autoalojados</li>
+          </ul>
+          <div class="chips"><span class="chip">Ubuntu Server</span><span class="chip">Docker</span><span class="chip">PostgreSQL</span><span class="chip">Bash</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="exp.eyebrow">// 04 · experiencia</p>
+    <h2 data-i18n="exp.title">Trayectoria</h2>
+    <div class="timeline">
+      <div class="item">
+        <p class="when" data-i18n="exp.1.when">2026 — hoy</p>
+        <h3 data-i18n="exp.1.title">Formación como desarrollador backend</h3>
+        <p class="org">CFGS DAM · ILERNA</p>
+        <p data-i18n="exp.1.desc">Java, SQL, Python y Linux. Proyectos personales y homelab.</p>
+      </div>
+      <div class="item past">
+        <p class="when">2021 — 2026</p>
+        <h3>Senior Content Moderator</h3>
+        <p class="org">Majorel / Teleperformance · Barcelona</p>
+        <p data-i18n="exp.2.desc">Control de calidad con normativas detalladas y cambiantes, calibraciones con QA y trabajo en un equipo internacional.</p>
+      </div>
+      <div class="item past">
+        <p class="when">2010 — 2021</p>
+        <h3 data-i18n="exp.3.title">Diseño gráfico y producción audiovisual</h3>
+        <p class="org" data-i18n="exp.3.org">MG Solutions (Suecia) · Superior Taxes (EE. UU.) · INAM · SEDIS · Maya TV (Honduras)</p>
+        <p data-i18n="exp.3.desc">Edición de vídeo para televisión, campañas institucionales, diseño editorial, modelado 3D en Blender y
+          gestión web con Joomla y HTML5.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formacion">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="edu.eyebrow">// 05 · formación</p>
+    <h2 data-i18n="edu.title">Formación</h2>
+    <div class="edu">
+      <div class="group"><h3>2026 — 2028</h3><h4>CFGS DAM</h4><p data-i18n="edu.1">ILERNA · Desarrollo de Aplicaciones Multiplataforma</p></div>
+      <div class="group"><h3>2023 — 2024</h3><h4>Full Stack Bootcamp</h4><p>MigraCode Barcelona</p></div>
+      <div class="group"><h3 data-i18n="edu.3.when">Estudios universitarios</h3><h4 data-i18n="edu.3.title">Ingeniería en Sistemas</h4><p>Honduras</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="contact.eyebrow">// 06 · contacto</p>
+    <h2 data-i18n="contact.title">¿Hablamos?</h2>
+    <p data-i18n="contact.text">Busco mi primer puesto como Junior Backend, Java o Software Developer.
+      Barcelona · abierto a híbrido, remoto y presencial.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:samuel.riedel@outlook.com" data-i18n="contact.email">Escríbeme por email</a>
+      <a class="btn" href="https://www.linkedin.com/in/samuel-riedel" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="https://github.com/Samuel-Riedel" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© <span id="year">2026</span> Samuel Riedel</div></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
