@@ -65,7 +65,7 @@ function setLang(lang) {
     if (text !== undefined) el.innerHTML = text;
   });
   document.documentElement.lang = lang;
-  document.querySelectorAll("[data-cv]").forEach((a) => { a.href = CV[lang]; });
+  document.querySelectorAll("[data-cv]").forEach((a) => { a.href = CV[lang]; a.dataset.goatcounterClick = "cv-" + lang; });
   document.querySelectorAll("[data-lang]").forEach((b) => {
     b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
   });
